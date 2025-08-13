@@ -1,0 +1,1648 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="http://kit.fontawesome.com/54f0cb7e4a.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Thế giới di động</title>
+  </head>
+  <body>
+    <header>
+      <img src="image/header.png" alt="" />
+    </header>
+    <nav>
+      <div class="container">
+        <ul>
+          <li><img style="width: 230px" src="image/logo.png" alt="" /></li>
+          <li id="address-form">
+            <a href="#"> Hồ Chí Minh <i class="fas fa-sort-down"></i></a>
+          </li>
+          <li>
+            <input type="text" placeholder="Bạn tìm gì..." /><i
+              class="fas fa-search"
+            ></i>
+          </li>
+          <li>
+            <a href=""></a
+            ><button><i class="fas fa-shopping-cart"></i>Giỏ hàng</button>
+          </li>
+          <li>
+            <a href=""
+              >Lịch sử <br />
+              đơn hàng</a
+            >
+          </li>
+          <li>
+            <a href=""
+              ><span class="btn-content"><span class="btn-top">.</span></span
+              >Mua thẻ nạp ngay!</a
+            >
+          </li>
+          <li>
+            <a href=""
+              >24h <br />
+              Công nghệ</a
+            >
+          </li>
+          <li><a href="">Hỏi đáp</a></li>
+          <li><a href="">Game App</a></li>
+          <!-- Form nhập địa chỉ -->
+          <div class="address-form">
+            <div class="address-form-content">
+              <h2>Chọn địa chỉ nhận hàng <span id="address-close">X</span></h2>
+              <form action="">
+                <p>
+                  Chọn đầy đủ địa chỉ nhận hàng để biết chính xác thời gian giao
+                </p>
+                <select name="" id="">
+                  <option value="#">--Chọn địa điểm</option>
+                  <option value="#">Hà Nội</option>
+                  <option value="#">Đà Nẵng</option>
+                </select>
+
+                <select name="" id="">
+                  <option value="#">--Vui lòng chọn Quận/Huyện</option>
+                  <option value="#">Hà Nội</option>
+                  <option value="#">Đà Nẵng</option>
+                </select>
+
+                <select name="" id="">
+                  <option value="#">--Vui lòng chọn Phường/Xã</option>
+                  <option value="#">Hà Nội</option>
+                  <option value="#">Đà Nẵng</option>
+                </select>
+
+                <input
+                  type="text"
+                  placeholder="Số nhà, tên đường (không bắt buộc)"
+                />
+
+                <button>XÁC NHẬN</button>
+              </form>
+            </div>
+          </div>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="menu-bar">
+      <div class="container">
+        <div class="menu-bar-content">
+          <ul>
+            <li>
+              <a href=""><i class="fas fa-mobile-alt"></i>Điện thoại</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-laptop"></i>Laptop</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-tablet"></i>Tablet</a>
+            </li>
+            <li>
+              <a href=""
+                ><i class="fas fa-headphones-alt"></i>Phụ kiện<i
+                  class="fas fa-sort-down"
+                ></i
+              ></a>
+              <div class="submenu">
+                <ul>
+                  <li><h2>PHỤ KIỆN DI ĐỘNG</h2></li>
+                  <li><a href="">Sạc dự phòng</a></li>
+                  <li><a href="">Sạc, cáp</a></li>
+                  <li><a href="">Ốp lưng điện thoại</a></li>
+                  <li><a href="">Ốp lưng máy tính bảng</a></li>
+                  <li><a href="">Miếng dán</a></li>
+                  <li><a href="">Miếng dán Camera</a></li>
+                  <li><a href="">Túi đựng AirPods</a></li>
+                  <li><a href="">Bút tablet</a></li>
+                  <li><a href="">Giá đỡ laptop, điện thoại</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-clock"></i>Smartwatch</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-stopwatch"></i>Đồng hồ</a>
+            </li>
+            <li>
+              <a href=""
+                ><i class="fas fa-desktop"></i>PC, Máy in
+                <i class="fas fa-sort-down"></i
+              ></a>
+              <div class="submenu">
+                <ul>
+                  <li><h2>PC, MÀN HÌNH</h2></li>
+                  <li><a href="">Máy tính để bàn</a></li>
+                  <li><a href="">Màn hình máy tính</a></li>
+                  <li><a href="">Giá treo màn hình</a></li>
+                  <li><a href="">Máy chơi game</a></li>
+                  <li><a href="">Phần mềm</a></li>
+                  <li><h2>MÁY IN, MỰC IN</h2></li>
+                  <li><a href="">Mực in</a></li>
+                  <li><a href="">Máy in</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="">Máy cũ, thu cũ <i class="fas fa-sort-down"></i></a>
+              <div class="submenu">
+                <ul>
+                  <li><h2>MÁY CŨ, THU CŨ</h2></li>
+                  <li><a href="">Máy cũ giá tốt</a></li>
+                  <li><a href="">Thu cũ đổi mới</a></li>
+                  <li><a href="">Thu mua máy cũ</a></li>
+                </ul>
+              </div>
+            </li>
+            <li id="sim">
+              <a href="">Sim, Thẻ cào<i class="fas fa-sort-down"></i></a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="">Sim, thẻ cào</a></li>
+                  <li><a href="">eSim du lịch</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="">Dịch vụ tiện ích<i class="fas fa-sort-down"></i></a>
+              <div class="submenu">
+                <ul>
+                  <li><h2>THANH TOÁN HÓA ĐƠN</h2></li>
+                  <li><a href="">Đóng tiền trả góp</a></li>
+                  <li><a href="">Đóng tiền điện</a></li>
+                  <li><a href="">Đóng tiền nước</a></li>
+                  <li><a href="">Đóng tiền NET FPT</a></li>
+                  <li><a href="">Đóng tiền net, cáp</a></li>
+                  <li><a href="">Vé tàu, xe, máy bay</a></li>
+
+                  <li><h2>BẢO HÀNH - BẢO HIỂM</h2></li>
+                  <li id="xe"><a href="">Bảo hiểm xe máy - Ô tô</a></li>
+                  <li><a href="">Đóng BHYT - BHXH</a></li>
+                  <li><a href="">Bảo hành rơi vỡ</a></li>
+                  <li><a href="">Bảo hành mở rộng</a></li>
+                  <li><a href="">Bảo hành 1 đổi 1</a></li>
+
+                  <li><h2>TIỆN ÍCH VIỄN THÔNG</h2></li>
+                  <li><a href="">Mua gói data 3G, 4G</a></li>
+                  <li><a href="">Nạp tiền trả trước</a></li>
+                  <li><a href="">Nạp tiền trả sau</a></li>
+                  <li><a href="">Thẻ cào game</a></li>
+                  <li><a href="">Thẻ cào điện thoại</a></li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------SLider------------- -->
+    <section class="slider">
+      <div class="container">
+        <div class="slider-content">
+          <div class="slider-content-left">
+            <div class="slider-content-left-top-container">
+              <div class="slider-content-left-top">
+                <a href=""><img src="image/Dienthoai.png" alt="" /></a>
+                <a href=""><img src="image/laptop.png" alt="" /></a>
+                <a href=""><img src="image/tablet.png" alt="" /></a>
+                <a href=""><img src="image/phukien.png" alt="" /></a>
+                <a href=""><img src="image/Smartwatch.png" alt="" /></a>
+              </div>
+              <div class="slider-content-left-top-btn">
+                <i class="fas fa-chevron-left"></i>
+                <i class="fas fa-chevron-right"></i>
+              </div>
+            </div>
+            <div class="slider-content-left-bottom">
+              <li class="active">
+                Galaxy Z Fold7 | Z Flip7 <br />
+                Đặt Trước Rước Quà khủng
+              </li>
+              <li>
+                Sắm iPhone 16 <br />
+                Giảm Đến 3 Triệu
+              </li>
+              <li>
+                OPPO Reno6 Z 5G <br />
+                Giá 9.490.000đ, Quà Ngon<br />
+              </li>
+              <li>
+                Sắm Vivo Y72 5G <br />
+                Giảm Ngay 400.000đ
+              </li>
+              <li>
+                Apple Watch S6 <br />
+                Đồng Giảm Sốc 15%
+              </li>
+            </div>
+          </div>
+
+          <div class="slider-content-right">
+            <li>
+              <a href=""><img src="./image/uudai1.png" alt="" /></a>
+              <a href=""><img src="./image/uudai2.png" alt="" /></a>
+              <a href=""><img src="./image/uudai3.png" alt="" /></a>
+              <a href=""><img src="./image/uudai4.png" alt="" /></a>
+            </li>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner-one">
+      <div class="container">
+        <img style="width: 100%" src="image/banner_giamgia.png" alt="" />
+      </div>
+    </section>
+
+    <!-- slider-product -->
+    <section class="slider-product-one">
+      <div class="container">
+        <div class="slider-product-one-content">
+          <div class="slider-product-one-content-title">
+            <h2>Săn Sale Online Mỗi Ngày</h2>
+          </div>
+          <div class="slider-product-one-content-container">
+            <div class="slider-product-one-content-items-content">
+              <div class="slider-product-one-content-items">
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product1.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HỖ TRỢ NFC</p>
+                      </li>
+                      <li id="name">Samsung Galaxy S24 Ultra 5G 12GB/256GB</li>
+                      <li></li>
+                      <li>23.850.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>29.450.000 <sup>đ</sup></p>
+                        <span>-19%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 500.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product2.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE ĐẾN 10/8</p>
+                      </li>
+                      <li id="name">Xiaomi Redmi 13x 6GB/128GB</li>
+                      <li>Online giá rẻ</li>
+                      <li>3.820.000<sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>4.220.000<sup>đ</sup></p>
+                        <span>-9%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 350.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product3.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE 23/7-31/8</p>
+                      </li>
+                      <li id="name">OPPO A5 6GB/128GB</li>
+                      <li></li>
+                      <li>5.290.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>6.290.000<sup></sup></p>
+                        <span>15%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 250.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product4.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE 23/7-31/8</p>
+                      </li>
+                      <li id="name">Vivo V50 Lite 8GB/256GB</li>
+                      <li></li>
+                      <li>8.830.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>29.450.00 <sup>đ</sup></p>
+                        <span>-19%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 600.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product5.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>DEAL VÔ CỰC</p>
+                      </li>
+                      <li id="name">Realme C71 4GB/128GB</li>
+                      <li>Online giá rẻ</li>
+                      <li>3.920.000<sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>4.920.000 <sup>đ</sup></p>
+                        <span>-15%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 250.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="slider-product-one-content-items">
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product11.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HỖ TRỢ NFC</p>
+                      </li>
+                      <li id="name">Samsung Galaxy S24 Ultra 5G 12GB/256GB</li>
+                      <li></li>
+                      <li>23.850.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>29.450.000 <sup>đ</sup></p>
+                        <span>-19%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 500.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product12.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE ĐẾN 10/8</p>
+                      </li>
+                      <li id="name">Xiaomi Redmi 13x 6GB/128GB</li>
+                      <li>Online giá rẻ</li>
+                      <li>3.820.000<sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>4.220.000<sup>đ</sup></p>
+                        <span>-9%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 350.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product13.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE 23/7-31/8</p>
+                      </li>
+                      <li id="name">OPPO A5 6GB/128GB</li>
+                      <li></li>
+                      <li>5.290.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>6.290.000<sup></sup></p>
+                        <span>15%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 250.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product14.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE 23/7-31/8</p>
+                      </li>
+                      <li id="name">Vivo V50 Lite 8GB/256GB</li>
+                      <li></li>
+                      <li>8.830.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>29.450.00 <sup>đ</sup></p>
+                        <span>-19%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 600.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product15.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>DEAL VÔ CỰC</p>
+                      </li>
+                      <li id="name">Realme C71 4GB/128GB</li>
+                      <li>Online giá rẻ</li>
+                      <li>3.920.000<sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>4.920.000 <sup>đ</sup></p>
+                        <span>-15%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 250.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="slider-product-one-content-items">
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product16.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HỖ TRỢ NFC</p>
+                      </li>
+                      <li id="name">Samsung Galaxy S24 Ultra 5G 12GB/256GB</li>
+                      <li></li>
+                      <li>23.850.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>29.450.000 <sup>đ</sup></p>
+                        <span>-19%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 500.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product17.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE ĐẾN 10/8</p>
+                      </li>
+                      <li id="name">Xiaomi Redmi 13x 6GB/128GB</li>
+                      <li>Online giá rẻ</li>
+                      <li>3.820.000<sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>4.220.000<sup>đ</sup></p>
+                        <span>-9%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 350.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product18.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE 23/7-31/8</p>
+                      </li>
+                      <li id="name">OPPO A5 6GB/128GB</li>
+                      <li></li>
+                      <li>5.290.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>6.290.000<sup></sup></p>
+                        <span>15%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 250.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product19.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>HOTSALE 23/7-31/8</p>
+                      </li>
+                      <li id="name">Vivo V50 Lite 8GB/256GB</li>
+                      <li></li>
+                      <li>8.830.000 <sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>29.450.00 <sup>đ</sup></p>
+                        <span>-19%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 600.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+
+                <div class="slider-product-one-content-item1">
+                  <a href="">
+                    <img id="imga" src="image/product20.jpg" alt="" />
+                    <div class="slider-product-one-content-item1-text">
+                      <li>
+                        <img src="image/icon1.png" alt="" />
+                        <p>DEAL VÔ CỰC</p>
+                      </li>
+                      <li id="name">Realme C71 4GB/128GB</li>
+                      <li>Online giá rẻ</li>
+                      <li>3.920.000<sup>đ</sup></li>
+                      <!--giá đã giảm-->
+                      <li>
+                        <p>4.920.000 <sup>đ</sup></p>
+                        <span>-15%</span>
+                      </li>
+                      <!--giá chưa giảm-->
+                      <li>Quà 250.000 <sup>đ</sup></li>
+                      <li>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </li>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="slider-product-one-content-btn">
+              <i class="fas fa-chevron-left fa-chevron-left-slider"></i>
+              <i class="fas fa-chevron-right fa-chevron-right-slider"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Gallery-->
+    <section class="product-gallery-one">
+      <div class="container">
+        <div class="product-gallery-one-content">
+          <div class="product-gallery-one-content-title">
+            <h2>ĐIỆN THOẠI NỔI BẬT NHẤT</h2>
+            <ul>
+              <li><a href="">Samsung Galaxy A72</a></li>
+              <li><a href="">iPhone 12 Pro Max 123GB</a></li>
+              <li><a href="">Oppo Reno6 Z 5G</a></li>
+              <li><a href="">Xem tất cả</a></li>
+            </ul>
+          </div>
+          <div class="product-gallery-one-content-product">
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product21.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">Samsung Galaxy A56 5G 12GB/256GB</li>
+                  <li></li>
+                  <li>10.880.000 <sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>11.780.000 <sup>đ</sup></p>
+                    <span>-7%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 400.000 <sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product22.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">Samsung Galaxy S25 Ultra 5G 12GB/256GB</li>
+                  <li></li>
+                  <li>28.380.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>33.380.000<sup>đ</sup></p>
+                    <span>-14%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product23.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">vivo Y19s Pro 8GB/128GB</li>
+                  <li></li>
+                  <li>5.400.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>6.780.000 <sup>đ</sup></p>
+                    <span>-7%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 250.000<sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product24.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">realme C71 4GB/128GB</li>
+                  <li></li>
+                  <li>3.820.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>4.220.000<sup>đ</sup></p>
+                    <span>-9%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 350.000 <sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product25.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">iPhone 16e 128GB</li>
+                  <li></li>
+                  <li>16.290.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>16.690.000<sup>đ</sup></p>
+                    <span>-2%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 500.000 <sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product26.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">Samsung Galaxy A06 5G 6GB/128GB</li>
+                  <li></li>
+                  <li>4.410.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>5.110.000<sup>đ</sup></p>
+                    <span>-7%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 900.000<sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product27.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">Samsung Galaxy A36 5G 12GB/256GB</li>
+                  <li></li>
+                  <li>9.810.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>10.110.000<sup>đ</sup></p>
+                    <span>-8%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 400.000 <sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product28.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">Samsung Galaxy Z Flip7 5G 12GB/256GB</li>
+                  <li></li>
+                  <li>10.880.000 <sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>11.780.000 <sup>đ</sup></p>
+                    <span>-7%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 400.000 <sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product31.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">Samsung Galaxy Z Flip7 FE 5G 8GB/128GB</li>
+                  <li></li>
+                  <li>20.990.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>22.990.000<sup>đ</sup></p>
+                    <span>-8%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>
+                    Giảm thêm 1.900.000<sup>đ</sup> và Quà 100.000<sup>đ</sup>
+                  </li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+
+            <div class="product-gallery-one-content-product-item">
+              <a href="">
+                <img id="imga2" src="image/product30.jpg" alt="" />
+                <div class="product-gallery-one-content-product-item-text">
+                  <li>
+                    <img src="image/icon1.png" alt="" />
+                    <p>DEAL VÔ CỰC</p>
+                  </li>
+                  <li id="name2">iPhone 16 Pro Max 256GB</li>
+                  <li>Online giá rẻ quá</li>
+                  <li>30.090.000<sup>đ</sup></li>
+                  <!--giá đã giảm-->
+                  <li>
+                    <p>34.290.000<sup>đ</sup></p>
+                    <span>-7%</span>
+                  </li>
+                  <!--giá chưa giảm-->
+                  <li>Quà 500.000 <sup>đ</sup></li>
+                  <li>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </li>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Product-gallery 2 -->
+     <section class="product-gallery-two">
+      <div class="container">
+        <div class="product-gallery-two-content">
+          <div class="product-gallery-two-content-right">
+              <a href="">
+                <img src="image/banner_uudai.png" alt="">
+              </a>
+          </div>
+
+          <div class="product-gallery-two-content-left">
+              <div class="product-gallery-two-content-left-top">
+                  <!-- <li class="active2"><a href="">Đồng Hồ Thông Minh</a></li>
+                  <li><a href="">Smartphone Mới</a></li>
+                  <li><a href="">Laptop Mỏng Nhẹ</a></li>
+                  <li><a href="">Headphone Thời Trang</a></li>
+                  <li><a href="">Xem tất cả </a><i class="fas fa-caret-right"></i></li> -->
+                  <li class="active2">Đồng Hồ Thông Minh</li>
+                  <li>Smartphone Mới</li>
+                  <li>Laptop Mỏng Nhẹ</li>
+                  <li>Headphone Thời Trang</li>
+                  <li><a href="">Xem tất cả </a><i class="fas fa-caret-right"></i></li>
+              </div>
+
+              <div class="product-gallery-two-content-left-bottom">
+                <div class="product-gallery-two-content-left-bottom-product">
+                  <div class="product-gallery-two-content-left-bottom-items">
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                      
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product2_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">HP Pavilion 15 eg3093TU i5 1335U (8C5L4PA)</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                      
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product3_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>   
+                    
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product4_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                  </div>
+
+                  <div class="product-gallery-two-content-left-bottom-items">
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product5_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product6_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                      
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product7_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>   
+                    
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product8_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                  </div>
+
+                  <div class="product-gallery-two-content-left-bottom-items">
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product9_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product10_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                      
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product11_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>   
+                    
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product12_uudai.png" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                  </div>
+            
+                  <div class="product-gallery-two-content-left-bottom-items">
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product2_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                      
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product3_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>   
+                    
+                      <div class="product-gallery-two-content-left-bottom-item">
+                        <a href="">
+                            <img id="ig" src="image/product4_uudai.jpg" alt="">
+                            <div class="product-gallery-two-content-left-bottom-item-text">
+                                <li>
+                                  <img src="image/icon1.png" alt="" />
+                                  <p>DEAL VÔ CỰC</p>
+                                </li>
+                                <li id="name3">OPPO Reno14 5G 12GB/512GB</li>
+                                <li>Online giá rẻ quá</li>
+                                <!--giá đã giảm-->
+                                <li>16.690.000<sup>đ</sup></li>
+                                <!--giá chưa giảm-->
+                                <li>
+                                  <p>17.290.000<sup>đ</sup></p>
+                                  <span>-7%</span>
+                                </li>
+                                <li>Quà 300.000 <sup>đ</sup></li>
+                                <li>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                  <i class="fas fa-star"></i>
+                                </li>                          
+                            </div>
+
+
+
+
+                        </a>
+                      </div>
+                  </div>
+                </div>
+
+                <div class="product-gallery-two-content-btn">
+                    <i class="fas fa-chevron-left fa-chevron-left-slider2"></i>
+                    <i class="fas fa-chevron-right fa-chevron-right-slider2"></i>
+                </div>
+
+              </div>
+
+              
+          </div>
+
+        </div>
+      </div>
+     </section>
+
+     <footer>
+        <div class="infor-left">
+          <div class="infor-left-text">
+              <h2>Tổng đài hỗ trợ</h2>
+              <li >Gọi mua: <a  id="phone" href="tel:05689952"> 1900 232 460 </a>(8:00 - 21:30)</li>
+              <li >Khiếu nại: <a id="phone" href="tel:05689952">1800.1062 </a>(8:00 - 21:30)</li>
+              <li >Bảo hành: <a id="phone" href="tel:05689952">1900 232 464 </a>(8:00 - 21:00)</li>
+          </div>
+          <div class="infor-left-text">
+               <h2>Về công ty</h2>
+               <li><a href="">Giới thiệu công ty (MWG.vn)</a></li>
+               <li><a href="">Tuyển dụng</a></li>
+               <li><a href="">Gởi góp ý, khiếu nại</a></li>
+               <li><a href="">Tìm siêu thị (2.965 shop)</a></li>
+          </div>
+          <div class="infor-left-text">
+              <h2>Thông tin khác</h2>
+              <li><a href="">Tích điểm Quà tặng VIP</a></li>
+              <li><a href="">Lịch sử mua hàng</a></li>
+              <li><a href="">Đăng ký bán hàng CTV chiết khấu cao</a></li>
+              <li><a href="">Tìm hiểu về mua trả chậm</a></li>
+              <li><a href="">Chính sách bảo hành</a></li>
+          </div>
+
+          <li></li>
+        </div>
+
+        <div class="infor-right">
+          <div class="title-content">
+            <p>Website cùng tập đoàn</p>
+            <li><a href=""><i class="iconlogo-topzone visible"></i></a></li>
+          </div>
+
+        </div>
+     </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
